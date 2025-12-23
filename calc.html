@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./bootstrap-5.3.0-alpha3-dist/css/bootstrap.min.css">
+      <link rel="stylesheet" href="./style.css">
+    
+</head>
+<body class="   rf p-2 fw-bolder" style="word-spacing: 10px; font-size: 30px; ">
+    
+   
+    <div>
+        <input readonly id="ids" placeholder="0">
+       
+        <div class=" text-center container m-2 d-flex">
+            <button onclick="clra()" class="btn border border-rounded text-danger">C</button>
+             <button onclick="button('%')" class="btn border border-rounded fx">%</button>
+              <!-- <button onclick="button()" class="btn border border-rounded fx">x</button> -->
+                 <button onclick="button('/')" class="btn border border-rounded fx">/</button>
+                  <button onclick="button('+')" class="btn border border-rounded  fx">+</button>
+            
+        </div>
+         <div class="text-center container m-2 d-flex">
+                 <button onclick="button(7)" class="btn border border-rounded text-light r">7</button>
+             <button onclick="button(8)" class="btn border border-rounded text-light r">8</button>
+              <button onclick="button(9)" class="btn border border-rounded text-light r">9</button>
+                 
+                    <button onclick="button('*')" class="btn border border-rounded  fx">*</button>
+        </div>
+         <div class=" text-center container m-2 d-flex">
+            <button onclick="button(4)" class="btn border border-rounded text-light r">4</button>
+             <button onclick="button(5)" class="btn border border-rounded text-light r">5</button>
+              <button onclick="button(6)" class="btn border border-rounded text-light r ">6</button>
+                 
+                   <button onclick="button('-')" class="btn border border-rounded  fx">-</button>
+        </div>
+         <div class=" text-center container m-2 d-flex">
+            <button onclick="button(1)" class="btn border border-rounded text-light r">1</button>
+             <button onclick="button(2)" class="btn border border-rounded text-light r">2</button>
+              <button onclick="button(3)" class="btn border border-rounded text-light r">3</button>
+                  <button onclick="button(0)" class="btn border border-rounded  fx">0</button>
+                     
+        </div>
+        <div class="text-center container m-2 d-flex">
+            
+             <button onclick="ww()" class="btn border border-rounded  fx">=</button>
+        </div>
+
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
